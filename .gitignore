@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Abaqus
+*.odb
+*.lck
+*.log
+*.dat
+*.msg
+*.sta
+*.sim
+*.prt
+*.023
+*.com
+*.dat
+*.mdl
+*.pac
+*.res
+*.sel
+*.stt
+
+# Results
+*_results.csv
+*_results.txt
